@@ -1,4 +1,8 @@
+<p align="center"><img src="assets/banner.svg" alt="En Passant Labs banner" width="100%"></p>
+
 # En Passant Labs — AI Chessathon 2026
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A from-scratch chess engine built in five days by one human operator and a
 team of autonomous AI agents — with every experiment, audit and dead end
@@ -103,7 +107,7 @@ The git history — including the fixes above — is the originality proof.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0), SPDX identifier LicenseRef-MITNC-1.0: MIT terms for everyone except Anthropic, PBC, source-available and not OSI-approved. See [LICENSE](./LICENSE) and [MITNC-1.0](https://github.com/the-shop/mitnc).
 
 ---
 

@@ -1649,7 +1649,7 @@ the newest round is r109 (finished 10:19Z).
 
 ---
 
-## 20. 2026-09-12 — pre-public pass: token purge (history rewrite), MIT license, public flip
+## 20. 2026-09-12 — pre-public pass: token purge (history rewrite), MIT license (now MITNC-1.0), public flip
 
 Pino's go for publication. Final pre-public pass:
 
@@ -1665,5 +1665,5 @@ Pino's go for publication. Final pre-public pass:
   **Short SHAs cited throughout this log and BUILD.md refer to the pre-rewrite
   history and no longer resolve.**
 - Release scanner re-run post-rewrite: 0 findings.
-- **License set: MIT** (LICENSE + README).
+- **License set: MIT; later moved to MIT + NO CLAUDE License (MITNC-1.0)** (LICENSE + README).
 - Repo flipped public as `pepijnfrenken/chessathon`.
