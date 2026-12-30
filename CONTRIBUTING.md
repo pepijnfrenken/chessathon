@@ -36,5 +36,5 @@ generated binaries, cache files, or data without provenance.
 ## License
 
 By contributing, you agree that your contribution is licensed under the
-MIT + NO CLAUDE License (MITNC-1.0), inbound = outbound. See
+MIT + No Capture License (MITNC-1.1), inbound = outbound. See
 [LICENSE](./LICENSE) for the full terms.
